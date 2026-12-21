@@ -1,3 +1,17 @@
+# customized caelestia
+
+To rebase from `main` to `unstable`, first pull updates from `main` then:
+```
+git rebase --onto upstream/unstable upstream/main custom
+```
+
+To rebase from `unstable` to `main`, first pull updates from `unstable` then:
+```
+git rebase --onto upstream/main upstream/unstable custom
+```
+
+---
+
 # caelestia
 
 This is the main repo of the Caelestia dotfiles and contains user configs for

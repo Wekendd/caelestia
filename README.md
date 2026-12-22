@@ -1,5 +1,9 @@
 # customized caelestia
 
+First run `git fetch upstream`
+
+To pull in new commits from the same upstream branch currently applied: `git rebase upstream/main custom` or `git rebase upstream/unstable custom`
+
 To rebase from `main` to `unstable`, first pull updates from `main` then:
 ```
 git rebase --onto upstream/unstable upstream/main custom
